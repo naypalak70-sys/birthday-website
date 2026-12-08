@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181714">
+  <meta name="description" content="A birthday love story made just for Parth.">
+  <title>For Parth, with all my love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=8">
+  <script src="script.js?v=4" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="For Parth, with love">P<span>✳</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#our-story">Our story</a>
+      <a href="#little-things">The little things</a>
+      <a href="#birthday-wish">Birthday wish</a>
+    </nav>
+    <div class="audio-control">
+      <input id="song-input" type="file" accept="audio/*" hidden>
+      <button id="music-button" class="music-button" type="button" aria-label="Play the birthday song">
+        <span class="music-icon" aria-hidden="true">♫</span>
+        <span id="music-label">Play our song</span>
+        <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </button>
+      <button id="remove-song-button" class="remove-song-button" type="button" aria-label="Remove selected song" title="Remove selected song" hidden>×</button>
+      <audio id="birthday-song" src="assets/birthday-song.mp3" loop preload="none"></audio>
+      <span id="music-status" class="music-status" aria-live="polite"></span>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <img class="hero-photo" src="assets/parth-photo.png" alt="Parth standing in front of the Vessel in New York">
+      <div class="hero-shade"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> A little love letter, just for you</p>
+        <h1>To my favorite<br>place in the world:<br><em>you, PARTH.</em></h1>
+        <p class="hero-copy">Some people make life brighter just by being in it.<br>You're my person, my home, my always.</p>
+        <a class="text-link" href="#our-story">Come with me <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-side-note">A STORY IN LITTLE MOMENTS <span>—</span> 2026</div>
+      <div class="hero-bottom">
+        <span>Made with all my love</span>
+        <span class="hero-heart" aria-hidden="true">♡</span>
+        <span>Scroll to begin</span>
+      </div>
+      <div class="floating-hearts" aria-hidden="true"></div>
+    </section>
+
+    <section id="our-story" class="story-section section-light">
+      <div class="section-inner story-layout">
+        <div class="story-photo-wrap reveal">
+          <div class="photo-frame">
+            <img class="story-photo" src="assets/parth-cathedral.png" alt="Parth in front of St. Patrick's Cathedral in New York">
+          </div>
+          <span class="photo-caption">MY FAVORITE KIND OF DAY</span>
+          <span class="photo-stamp" aria-hidden="true">♡</span>
+        </div>
+        <div class="story-copy reveal">
+          <p class="eyebrow"><span>01</span> A LOVE THAT CROSSES MILES</p>
+          <h2>Different cities,<br><em>one heart, one dream.</em></h2>
+          <p>And that dream is a lifetime with you. ❤️</p>
+          <p>Miles apart, but you're always the closest to my heart.</p>
+          <div class="signature">I LOVE YOU SO MUCH PARTH <span aria-hidden="true">❤️</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="little-things" class="gallery-section">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span>02</span> OUR LITTLE UNIVERSE</p>
+          <h2>The moments I<br><em>keep forever.</em></h2>
+          <p>Not every love story is made of grand gestures. Ours is in the little things.</p>
+        </div>
+        <div class="photo-gallery">
+          <figure class="gallery-card gallery-tall reveal">
+            <img src="assets/birthday-with-parth.png?v=2" alt="A woman holding a phone with Parth on a video call beside a birthday cake">
+            <figcaption><span>MY BIRTHDAY, MADE SWEETER BY YOU</span><b>Even miles apart, you were right there with me.</b></figcaption>
+          </figure>
+          <figure class="gallery-card gallery-offset reveal">
+            <img src="assets/parth-cityscape.png" alt="Parth by the New York City skyline">
+            <figcaption><span>OUR NEW YORK MEMORY</span><b>Every adventure is better with you.</b></figcaption>
+          </figure>
+          <figure class="gallery-card gallery-wide reveal">
+            <img src="assets/parth-statue-liberty.png" alt="Parth standing in front of the Statue of Liberty">
+            <figcaption><span>A DAY AT THE STATUE OF LIBERTY</span><b>Every New York moment is better with you.</b></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="reasons-section">
+      <div class="section-inner">
+        <div class="reasons-intro reveal">
+          <p class="eyebrow"><span>03</span> A FEW OF A MILLION</p>
+          <h2>Why I fall for<br><em>you, every day.</em></h2>
+        </div>
+        <div class="reasons-list">
+          <article class="reason reveal"><span>01</span><h3>Your heart</h3><p>How you care for everyone around you, so effortlessly.</p><span class="reason-flower">✳</span></article>
+          <article class="reason reveal"><span>02</span><h3>Your laughter</h3><p>One smile from you can turn my whole day around.</p><span class="reason-flower">✳</span></article>
+          <article class="reason reveal"><span>03</span><h3>Your steady hand</h3><p>With you beside me, even the unknown feels like home.</p><span class="reason-flower">✳</span></article>
+          <article class="reason reveal"><span>04</span><h3>Just being you</h3><p>No grand reason. No big explanation. Just you.</p><span class="reason-flower">✳</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="birthday-wish" class="wish-section">
+      <div class="wish-photo">
+        <img src="assets/parth-waterfront.png" alt="Parth by the New York City waterfront">
+        <div class="wish-shade"></div>
+      </div>
+      <div class="wish-content reveal">
+        <p class="eyebrow">TODAY, WE CELEBRATE YOU</p>
+        <h2>Happy birthday,<br><em>my dearest Parth.</em></h2>
+        <p>May this next trip around the sun bring you the same joy, kindness, and warmth you bring to everyone lucky enough to know you. I hope you feel as loved today as you make me feel every day.</p>
+        <a id="surprise-link" class="surprise-link" href="surprise.html?name=Parth" target="_blank" rel="noopener">Open your birthday surprise <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="wish-mark" aria-hidden="true">P <span>♡</span> always</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Made for Parth, with all my love</span>
+    <span>Somehow, always <b>♡</b></span>
+  </footer>
+</body>
+</html>
